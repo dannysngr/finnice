@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T11:28:18+00:00",
+  "syncedAt": "2026-11-28T22:04:14+00:00",
   "markup": 1000,
   "strategy": "MAX across channels",
   "channels": [
@@ -36,7 +36,7 @@
       "name": "biggeek",
       "displayName": "BigGeek",
       "postIds": [],
-      "linesTotal": 1183,
+      "linesTotal": 1184,
       "winsMax": 0,
       "displayOnly": true
     }
@@ -930,7 +930,7 @@
           },
           {
             "color": "White",
-            "price": 105990,
+            "price": 106990,
             "simType": "—",
             "raw": "Смартфон Apple iPhone 17 512 ГБ (Белый | White)"
           },
@@ -998,7 +998,7 @@
           },
           {
             "color": "White",
-            "price": 105990,
+            "price": 106990,
             "simType": "—",
             "raw": "Смартфон Apple iPhone 17 512 ГБ (Белый | White)"
           },
