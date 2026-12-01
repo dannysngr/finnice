@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T13:05:43+00:00",
+  "syncedAt": "2026-12-01T05:35:15+00:00",
   "markup": 1000,
   "strategy": "MAX across channels",
   "channels": [
@@ -36,7 +36,7 @@
       "name": "biggeek",
       "displayName": "BigGeek",
       "postIds": [],
-      "linesTotal": 1187,
+      "linesTotal": 0,
       "winsMax": 0,
       "displayOnly": true
     }
@@ -57,8 +57,7 @@
       "tgKey": "Apple|AirPods 4|нет",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 12200,
-        "biggeek": 9990
+        "mistore095": 12200
       },
       "details": {
         "mistore095": [
@@ -67,14 +66,6 @@
             "price": 12200,
             "simType": "SIM",
             "raw": "Air pods 4"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "",
-            "price": 9990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods 4 без активного шумоподавления (2024)"
           }
         ]
       }
@@ -89,8 +80,7 @@
       "tgKey": "Apple|AirPods 4 ANC|нет",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 16200,
-        "biggeek": 10990
+        "mistore095": 16200
       },
       "details": {
         "mistore095": [
@@ -99,14 +89,6 @@
             "price": 16200,
             "simType": "SIM",
             "raw": "Apple AirPods ANC"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "",
-            "price": 10990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods 4 с активным шумоподавлением (ANC) и беспроводным зарядным футляром (2024)"
           }
         ]
       }
@@ -121,8 +103,7 @@
       "tgKey": "Apple|AirPods Max|нет",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 44000,
-        "biggeek": 38990
+        "mistore095": 44000
       },
       "details": {
         "mistore095": [
@@ -144,68 +125,6 @@
             "simType": "SIM",
             "raw": "Apple AirPods Max 2 2026 Starlight"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Midnight",
-            "price": 39990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max (USB-C) («Тёмная ночь» | Midnight) (2024)"
-          },
-          {
-            "color": "Midnight",
-            "price": 44990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max 2 («Тёмная ночь» | Midnight) (2026)"
-          },
-          {
-            "color": "Starlight",
-            "price": 41990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max (USB-C) («Сияющая звезда» | Starlight) (2024)"
-          },
-          {
-            "color": "Starlight",
-            "price": 43990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max 2 («Сияющая звезда» | Starlight) (2026)"
-          },
-          {
-            "color": "Blue",
-            "price": 38990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max (USB-C) (Голубой | Blue) (2024)"
-          },
-          {
-            "color": "Blue",
-            "price": 45990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max 2 (Голубой | Blue) (2026)"
-          },
-          {
-            "color": "Purple",
-            "price": 38990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max (USB-C) (Фиолетовый | Purple) (2024)"
-          },
-          {
-            "color": "Purple",
-            "price": 42990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max 2 (Фиолетовый | Purple) (2026)"
-          },
-          {
-            "color": "Orange",
-            "price": 38990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max (USB-C) (Оранжевый | Orange) (2024)"
-          },
-          {
-            "color": "Orange",
-            "price": 42990,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Max 2 (Оранжевый | Orange) (2026)"
-          }
         ]
       }
     },
@@ -219,8 +138,7 @@
       "tgKey": "Apple|AirPods Pro 3|нет",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 19200,
-        "biggeek": 19690
+        "mistore095": 19200
       },
       "details": {
         "mistore095": [
@@ -229,14 +147,6 @@
             "price": 19200,
             "simType": "SIM",
             "raw": "Air Pods Pro 3"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "",
-            "price": 19690,
-            "simType": "—",
-            "raw": "Беспроводные наушники Apple AirPods Pro 3 (2025)"
           }
         ]
       }
@@ -251,8 +161,7 @@
       "tgKey": "Apple|iPhone 13|128 ГБ",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 46000,
-        "biggeek": 50990
+        "mistore095": 46000
       },
       "details": {
         "mistore095": [
@@ -261,44 +170,6 @@
             "price": 46000,
             "simType": "SIM",
             "raw": "Apple iPhone 13 Pro 128GB Graphite 🇪🇺"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Midnight",
-            "price": 50990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 128 ГБ («Тёмная ночь» | Midnight)"
-          },
-          {
-            "color": "Starlight",
-            "price": 54990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 128 ГБ («Сияющая звезда» | Starlight)"
-          },
-          {
-            "color": "Blue",
-            "price": 54990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 128 ГБ (Синий | Blue)"
-          },
-          {
-            "color": "Red",
-            "price": 54990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 128 ГБ (PRODUCT)RED"
-          },
-          {
-            "color": "Pink",
-            "price": 54990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 128 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Green",
-            "price": 54990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 128 ГБ (Зелёный | Green)"
           }
         ]
       }
@@ -313,8 +184,7 @@
       "tgKey": "Apple|iPhone 13|256 ГБ",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 50000,
-        "biggeek": 55990
+        "mistore095": 50000
       },
       "details": {
         "mistore095": [
@@ -336,44 +206,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 13 Pro 256GB Silver 🇪🇺"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Midnight",
-            "price": 60990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 256 ГБ («Тёмная ночь» | Midnight)"
-          },
-          {
-            "color": "Starlight",
-            "price": 60990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 256 ГБ («Сияющая звезда» | Starlight)"
-          },
-          {
-            "color": "Blue",
-            "price": 60990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 256 ГБ (Синий | Blue)"
-          },
-          {
-            "color": "Red",
-            "price": 55990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 256 ГБ (PRODUCT)RED"
-          },
-          {
-            "color": "Pink",
-            "price": 60990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 256 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Green",
-            "price": 60990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 13 256 ГБ (Зелёный | Green)"
-          }
         ]
       }
     },
@@ -387,8 +219,7 @@
       "tgKey": "Apple|iPhone 14|512 ГБ",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 54500,
-        "biggeek": 57990
+        "mistore095": 54500
       },
       "details": {
         "mistore095": [
@@ -397,80 +228,6 @@
             "price": 54500,
             "simType": "SIM",
             "raw": "Apple iPhone 14 512GB Blue 🇮🇳"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Midnight",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 512 ГБ («Тёмная ночь» | Midnight)"
-          },
-          {
-            "color": "Starlight",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 512 ГБ («Сияющая звезда» | Starlight)"
-          },
-          {
-            "color": "Blue",
-            "price": 57990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 512 ГБ (Синий | Blue)"
-          },
-          {
-            "color": "Red",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 512 ГБ (PRODUCT)RED"
-          },
-          {
-            "color": "Purple",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 512 ГБ (Фиолетовый | Purple)"
-          },
-          {
-            "color": "Yellow",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 512 ГБ (Жёлтый | Yellow)"
-          },
-          {
-            "color": "Midnight",
-            "price": 70990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 Plus 512 ГБ («Тёмная ночь» | Midnight)"
-          },
-          {
-            "color": "Starlight",
-            "price": 70990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 Plus 512 ГБ («Сияющая звезда» | Starlight)"
-          },
-          {
-            "color": "Blue",
-            "price": 70990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 Plus 512 ГБ (Синий | Blue)"
-          },
-          {
-            "color": "Red",
-            "price": 70990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 Plus 512 ГБ (PRODUCT)RED"
-          },
-          {
-            "color": "Purple",
-            "price": 70990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 Plus 512 ГБ (Фиолетовый | Purple)"
-          },
-          {
-            "color": "Yellow",
-            "price": 70990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 14 Plus 512 ГБ (Жёлтый | Yellow)"
           }
         ]
       }
@@ -485,8 +242,7 @@
       "tgKey": "Apple|iPhone 15|128 ГБ",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 54200,
-        "biggeek": 55990
+        "mistore095": 54200
       },
       "details": {
         "mistore095": [
@@ -502,68 +258,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 15 128GB Blue 🇮🇳"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 55990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 128 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "Blue",
-            "price": 55990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 128 ГБ (Голубой | Blue)"
-          },
-          {
-            "color": "Pink",
-            "price": 63990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 128 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Green",
-            "price": 60990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 128 ГБ (Зелёный | Green)"
-          },
-          {
-            "color": "Yellow",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 128 ГБ (Жёлтый | Yellow)"
-          },
-          {
-            "color": "Black",
-            "price": 68990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 128 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "Blue",
-            "price": 66990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 128 ГБ (Голубой | Blue)"
-          },
-          {
-            "color": "Pink",
-            "price": 62990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 128 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Green",
-            "price": 66990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 128 ГБ (Зелёный | Green)"
-          },
-          {
-            "color": "Yellow",
-            "price": 66990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 128 ГБ (Жёлтый | Yellow)"
-          }
         ]
       }
     },
@@ -577,8 +271,7 @@
       "tgKey": "Apple|iPhone 15|256 ГБ",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 61400,
-        "biggeek": 64490
+        "mistore095": 61400
       },
       "details": {
         "mistore095": [
@@ -594,62 +287,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 15 256GB Blue 🇮🇳"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 64490,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 256 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "Blue",
-            "price": 64490,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 256 ГБ (Голубой | Blue)"
-          },
-          {
-            "color": "Pink",
-            "price": 74990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 256 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Green",
-            "price": 73990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 256 ГБ (Зелёный | Green)"
-          },
-          {
-            "color": "Yellow",
-            "price": 72990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 256 ГБ (Жёлтый | Yellow)"
-          },
-          {
-            "color": "Black",
-            "price": 74990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 256 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "Blue",
-            "price": 75990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 256 ГБ (Голубой | Blue)"
-          },
-          {
-            "color": "Pink",
-            "price": 75990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 256 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Yellow",
-            "price": 71990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 15 Plus 256 ГБ (Жёлтый | Yellow)"
-          }
         ]
       }
     },
@@ -663,8 +300,7 @@
       "tgKey": "Apple|iPhone 16|128 ГБ",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 62000,
-        "biggeek": 63990
+        "mistore095": 62000
       },
       "details": {
         "mistore095": [
@@ -692,38 +328,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 16 128GB White 🇮🇳"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 16 128 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "White",
-            "price": 65990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 16 128 ГБ (Белый | White)"
-          },
-          {
-            "color": "Ultramarine",
-            "price": 63990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 16 128 ГБ («Ультрамарин» | Ultramarine)"
-          },
-          {
-            "color": "Pink",
-            "price": 65990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 16 128 ГБ (Розовый | Pink)"
-          },
-          {
-            "color": "Teal",
-            "price": 64990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 16 128 ГБ («Морская бирюза» | Teal)"
-          }
         ]
       }
     },
@@ -737,8 +341,7 @@
       "tgKey": "Apple|iPhone 17|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 75500,
-        "biggeek": 77990
+        "mistore095": 75500
       },
       "details": {
         "mistore095": [
@@ -771,38 +374,6 @@
             "price": 74500,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Air 256GB White 🇯🇵"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 78990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "Lavender",
-            "price": 79990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Лавандовый | Lavender)"
-          },
-          {
-            "color": "White",
-            "price": 78990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Белый | White)"
-          },
-          {
-            "color": "Mist Blue",
-            "price": 78990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Туманно-голубой | Mist Blue)"
-          },
-          {
-            "color": "Sage",
-            "price": 77990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Шалфейный | Sage)"
           }
         ]
       }
@@ -817,8 +388,7 @@
       "tgKey": "Apple|iPhone 17|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 75500,
-        "biggeek": 77990
+        "mistore095": 75500
       },
       "details": {
         "mistore095": [
@@ -852,38 +422,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Air 256GB White 🇯🇵"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 78990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "Lavender",
-            "price": 79990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Лавандовый | Lavender)"
-          },
-          {
-            "color": "White",
-            "price": 78990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Белый | White)"
-          },
-          {
-            "color": "Mist Blue",
-            "price": 78990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Туманно-голубой | Mist Blue)"
-          },
-          {
-            "color": "Sage",
-            "price": 77990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 256 ГБ (Шалфейный | Sage)"
-          }
         ]
       }
     },
@@ -897,8 +435,7 @@
       "tgKey": "Apple|iPhone 17|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 91500,
-        "biggeek": 94990
+        "mistore095": 91500
       },
       "details": {
         "mistore095": [
@@ -919,38 +456,6 @@
             "price": 91500,
             "simType": "SIM",
             "raw": "Apple iPhone 17 512GB White 🇮🇳"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 94990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "White",
-            "price": 106990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Белый | White)"
-          },
-          {
-            "color": "Mist Blue",
-            "price": 95990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Туманно-голубой | Mist Blue)"
-          },
-          {
-            "color": "Lavender",
-            "price": 103990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Лавандовый | Lavender)"
-          },
-          {
-            "color": "Sage",
-            "price": 98990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Шалфейный | Sage)"
           }
         ]
       }
@@ -965,8 +470,7 @@
       "tgKey": "Apple|iPhone 17|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 91500,
-        "biggeek": 94990
+        "mistore095": 91500
       },
       "details": {
         "mistore095": [
@@ -988,38 +492,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 512GB White 🇮🇳"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 94990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "White",
-            "price": 106990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Белый | White)"
-          },
-          {
-            "color": "Mist Blue",
-            "price": 95990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Туманно-голубой | Mist Blue)"
-          },
-          {
-            "color": "Lavender",
-            "price": 103990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Лавандовый | Lavender)"
-          },
-          {
-            "color": "Sage",
-            "price": 98990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 512 ГБ (Шалфейный | Sage)"
-          }
         ]
       }
     },
@@ -1033,8 +505,7 @@
       "tgKey": "Apple|iPhone 17 Pro|1 ТБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 135900,
-        "biggeek": 130990
+        "mistore095": 135900
       },
       "details": {
         "mistore095": [
@@ -1055,26 +526,6 @@
             "price": 135900,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro 1TB Silver 🇭🇰"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 156990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 1 ТБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 130990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 1 ТБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 137990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 1 ТБ («Насыщенный синий» | Deep Blue)"
           }
         ]
       }
@@ -1089,8 +540,7 @@
       "tgKey": "Apple|iPhone 17 Pro|1 ТБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 135900,
-        "biggeek": 130990
+        "mistore095": 135900
       },
       "details": {
         "mistore095": [
@@ -1112,26 +562,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro 1TB Silver 🇭🇰"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 156990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 1 ТБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 130990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 1 ТБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 137990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 1 ТБ («Насыщенный синий» | Deep Blue)"
-          }
         ]
       }
     },
@@ -1145,8 +575,7 @@
       "tgKey": "Apple|iPhone 17 Pro|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 99500,
-        "biggeek": 99990
+        "mistore095": 99500
       },
       "details": {
         "mistore095": [
@@ -1167,26 +596,6 @@
             "price": 99500,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro 256GB Silver 🇭🇰"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 107990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 256 ГБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 99990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 256 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 105990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 256 ГБ («Насыщенный синий» | Deep Blue)"
           }
         ]
       }
@@ -1201,8 +610,7 @@
       "tgKey": "Apple|iPhone 17 Pro|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 99500,
-        "biggeek": 99990
+        "mistore095": 99500
       },
       "details": {
         "mistore095": [
@@ -1224,26 +632,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro 256GB Silver 🇭🇰"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 107990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 256 ГБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 99990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 256 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 105990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 256 ГБ («Насыщенный синий» | Deep Blue)"
-          }
         ]
       }
     },
@@ -1257,8 +645,7 @@
       "tgKey": "Apple|iPhone 17 Pro|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 118500,
-        "biggeek": 119990
+        "mistore095": 118500
       },
       "details": {
         "mistore095": [
@@ -1279,26 +666,6 @@
             "price": 118500,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro 512GB Silver 🇭🇰"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 122990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 512 ГБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 119990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 512 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 121990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 512 ГБ («Насыщенный синий» | Deep Blue)"
           }
         ]
       }
@@ -1313,8 +680,7 @@
       "tgKey": "Apple|iPhone 17 Pro|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 118500,
-        "biggeek": 119990
+        "mistore095": 118500
       },
       "details": {
         "mistore095": [
@@ -1336,26 +702,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro 512GB Silver 🇭🇰"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 122990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 512 ГБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 119990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 512 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 121990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro 512 ГБ («Насыщенный синий» | Deep Blue)"
-          }
         ]
       }
     },
@@ -1369,8 +715,7 @@
       "tgKey": "Apple|iPhone 17 Pro Max|1 ТБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 143500,
-        "biggeek": 143990
+        "mistore095": 143500
       },
       "details": {
         "mistore095": [
@@ -1385,26 +730,6 @@
             "price": 143500,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro Max 1TB Silver 🇭🇰"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 145990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 1 ТБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 143990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 1 ТБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 144990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 1 ТБ («Насыщенный синий» | Deep Blue)"
           }
         ]
       }
@@ -1419,8 +744,7 @@
       "tgKey": "Apple|iPhone 17 Pro Max|1 ТБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 143500,
-        "biggeek": 143990
+        "mistore095": 143500
       },
       "details": {
         "mistore095": [
@@ -1436,26 +760,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro Max 1TB Silver 🇭🇰"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 145990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 1 ТБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 143990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 1 ТБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 144990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 1 ТБ («Насыщенный синий» | Deep Blue)"
-          }
         ]
       }
     },
@@ -1469,8 +773,7 @@
       "tgKey": "Apple|iPhone 17 Pro Max|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 110800,
-        "biggeek": 106990
+        "mistore095": 110800
       },
       "details": {
         "mistore095": [
@@ -1491,26 +794,6 @@
             "price": 110800,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro Max 256GB Silver 🇰🇷"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Cosmic Orange",
-            "price": 106990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 256 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 108990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 256 ГБ («Насыщенный синий» | Deep Blue)"
-          },
-          {
-            "color": "Silver",
-            "price": 114990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 256 ГБ (Серебристый | Silver)"
           }
         ]
       }
@@ -1525,8 +808,7 @@
       "tgKey": "Apple|iPhone 17 Pro Max|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 110800,
-        "biggeek": 106990
+        "mistore095": 110800
       },
       "details": {
         "mistore095": [
@@ -1548,26 +830,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro Max 256GB Silver 🇰🇷"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Cosmic Orange",
-            "price": 106990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 256 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 108990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 256 ГБ («Насыщенный синий» | Deep Blue)"
-          },
-          {
-            "color": "Silver",
-            "price": 114990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 256 ГБ (Серебристый | Silver)"
-          }
         ]
       }
     },
@@ -1581,8 +843,7 @@
       "tgKey": "Apple|iPhone 17 Pro Max|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 127500,
-        "biggeek": 123990
+        "mistore095": 127500
       },
       "details": {
         "mistore095": [
@@ -1603,26 +864,6 @@
             "price": 127500,
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro Max 512GB Silver 🇭🇰"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 129990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 512 ГБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 123990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 512 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 129990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 512 ГБ («Насыщенный синий» | Deep Blue)"
           }
         ]
       }
@@ -1637,8 +878,7 @@
       "tgKey": "Apple|iPhone 17 Pro Max|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 127500,
-        "biggeek": 123990
+        "mistore095": 127500
       },
       "details": {
         "mistore095": [
@@ -1660,26 +900,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17 Pro Max 512GB Silver 🇭🇰"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Silver",
-            "price": 129990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 512 ГБ (Серебристый | Silver)"
-          },
-          {
-            "color": "Cosmic Orange",
-            "price": 123990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 512 ГБ («Космический оранжевый» | Cosmic Orange)"
-          },
-          {
-            "color": "Deep Blue",
-            "price": 129990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17 Pro Max 512 ГБ («Насыщенный синий» | Deep Blue)"
-          }
         ]
       }
     },
@@ -1693,8 +913,7 @@
       "tgKey": "Apple|iPhone 17e|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 55500,
-        "biggeek": 62990
+        "mistore095": 55500
       },
       "details": {
         "mistore095": [
@@ -1710,26 +929,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone 17e 256GB Pink 🇮🇳"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Black",
-            "price": 62990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17e 256 ГБ (Чёрный | Black)"
-          },
-          {
-            "color": "White",
-            "price": 62990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17e 256 ГБ (Белый | White)"
-          },
-          {
-            "color": "Soft Pink",
-            "price": 62990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone 17e 256 ГБ (Бледно-розовый | Soft Pink)"
-          }
         ]
       }
     },
@@ -1743,8 +942,7 @@
       "tgKey": "Apple|iPhone Air|256 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 75000,
-        "biggeek": 79990
+        "mistore095": 75000
       },
       "details": {
         "mistore095": [
@@ -1760,32 +958,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone Air 256GB Gold 🇯🇵"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Space Black",
-            "price": 79990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 256 ГБ («Космический чёрный» | Space Black)"
-          },
-          {
-            "color": "Cloud White",
-            "price": 79990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 256 ГБ (Облачно-белый | Cloud White)"
-          },
-          {
-            "color": "Sky Blue",
-            "price": 79990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 256 ГБ (Небесно-голубой | Sky Blue)"
-          },
-          {
-            "color": "Light Gold",
-            "price": 79990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 256 ГБ (Светло-золотой | Light Gold)"
-          }
         ]
       }
     },
@@ -1799,8 +971,7 @@
       "tgKey": "Apple|iPhone Air|512 ГБ|SIM",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 85000,
-        "biggeek": 83990
+        "mistore095": 85000
       },
       "details": {
         "mistore095": [
@@ -1822,32 +993,6 @@
             "simType": "SIM",
             "raw": "Apple iPhone Air 512GB White 🇯🇵"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Space Black",
-            "price": 92990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 512 ГБ («Космический чёрный» | Space Black)"
-          },
-          {
-            "color": "Cloud White",
-            "price": 93990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 512 ГБ (Облачно-белый | Cloud White)"
-          },
-          {
-            "color": "Light Gold",
-            "price": 92990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 512 ГБ (Светло-золотой | Light Gold)"
-          },
-          {
-            "color": "Sky Blue",
-            "price": 83990,
-            "simType": "—",
-            "raw": "Смартфон Apple iPhone Air 512 ГБ (Небесно-голубой | Sky Blue)"
-          }
         ]
       }
     },
@@ -1861,8 +1006,7 @@
       "tgKey": "Apple|Apple Watch Series 11|42 мм",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 30900,
-        "biggeek": 33990
+        "mistore095": 30900
       },
       "details": {
         "mistore095": [
@@ -1884,14 +1028,6 @@
             "simType": "SIM",
             "raw": "Apple Watch 11 42mm Rose"
           }
-        ],
-        "biggeek": [
-          {
-            "color": "Розовое золото",
-            "price": 33990,
-            "simType": "—",
-            "raw": "Часы Apple Watch Series 11, 42 мм, алюминий цвета «розовое золото», ремешок Sport Band цвета «светлые румяна»"
-          }
         ]
       }
     },
@@ -1905,8 +1041,7 @@
       "tgKey": "Apple|Apple Watch Series 11|46 мм",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 32900,
-        "biggeek": 33990
+        "mistore095": 32900
       },
       "details": {
         "mistore095": [
@@ -1921,14 +1056,6 @@
             "price": 32900,
             "simType": "SIM",
             "raw": "Apple Watch 11 46mm Gray"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Фиолетовый туман",
-            "price": 33990,
-            "simType": "—",
-            "raw": "Часы Apple Watch Series 11, 46 мм, алюминий серебристого цвета, ремешок Sport Band цвета «фиолетовый туман»"
           }
         ]
       }
@@ -1966,8 +1093,7 @@
       "tgKey": "Apple|Apple Watch Ultra 3|49 мм",
       "source": "mistore095",
       "perChannel": {
-        "mistore095": 71500,
-        "biggeek": 59990
+        "mistore095": 71500
       },
       "details": {
         "mistore095": [
@@ -2012,14 +1138,6 @@
             "price": 62500,
             "simType": "SIM",
             "raw": "Apple Watch Ultra 3 Natural Titanium Light Blue Alpine Loop 🇰🇼"
-          }
-        ],
-        "biggeek": [
-          {
-            "color": "Синий/ярко-синий",
-            "price": 59990,
-            "simType": "—",
-            "raw": "Часы Apple Watch Ultra 3, 49 мм, титан светлого цвета, ремешок Trail цвета «синий/ярко-синий» (2025)"
           }
         ]
       }
